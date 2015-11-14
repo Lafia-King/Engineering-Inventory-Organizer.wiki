@@ -13,3 +13,21 @@ In order to login successfully, you need to make sure that the admin has added y
 ### Viewing a tool
 
 ### Booking a tool
+
+### Add a tool
+This function allows our user(administrator) to add new tools to the inventory manager. A form containing certain parameters as tool_id, tool_name, description, purchase date, supplier details, manufacturer details,lab(which lab it would be available in) is provided and the administrator fills them in and clicks the submit button to add to the database.
+
+To be able to add a tool:
+*You should have logged in with the instructions in the login feature
+*Click the add tool button
+*Fill in the form provided and submit the button
+*If unable to add, check all  fields to make sure you have put in the right detail(i.e put in a number for tool_id not text,or you have skipped a required field)
+
+### Delete/ Remove a tool: 
+This feature allows the administrator to remove a tool that no longer exist in the database or is sent out for repairs. There is a button that when pressed, goes into the database to find the id of the item that has been clicked on and removes it from the database.
+
+To be able to do this:
+*You should have logged in with the instructions in the login feature
+*Click on a tool you wish to remove from the database
+*Click the delete tool button 
+*Confirm/Reject your choice when the pop up message comes up by choosing either yes/no and submit
