@@ -23,7 +23,7 @@ To be able to add a tool:
 * Fill in the form provided and submit the button
 * If unable to add, check all  fields to make sure you have put in the right detail(i.e put in a number for tool_id not text,or you have skipped a required field)
 
-### Delete/ Remove a tool: 
+### Delete/ Remove a tool 
 This feature allows the administrator to remove a tool that no longer exist in the database or is sent out for repairs. There is a button that when pressed, goes into the database to find the id of the item that has been clicked on and removes it from the database.
 
 To be able to do this:
