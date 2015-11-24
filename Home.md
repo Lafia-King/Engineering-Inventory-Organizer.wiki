@@ -11,6 +11,12 @@ In order to login successfully, you need to make sure that the admin has added y
  * If you are unable to login, cross check your username and password. 
 
 ### Viewing a tool
+This feature enables you to view all tools or a single tool from the database. Ideally, it is supposed to be the home few a user sees after successfully logging in to the application.
+
+From the View_Equipment folder do the following:
+ * Run the index.php file. This would show you all tools in the database by default.
+ * Click on a tool name to view all details about that tool. The default view only shows some of the details which have been prioritized.
+ * Click 'back' if you want to return to the default view interface.
 
 ### Search Tool
 
