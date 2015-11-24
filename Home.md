@@ -32,12 +32,19 @@ To search for a tool providing you have already logged on:
 
 ### Add a tool
 This function allows our user(administrator) to add new tools to the inventory manager. A form containing certain parameters as tool_id, tool_name, description, purchase date, supplier details, manufacturer details,lab(which lab it would be available in) is provided and the administrator fills them in and clicks the submit button to add to the database.
-
 To be able to add a tool:
 * You should have logged in with the instructions in the login feature
 * Click the add tool button
 * Fill in the form provided and submit the button
 * If unable to add, check all  fields to make sure you have put in the right detail(i.e put in a number for tool_id not text,or you have skipped a required field)
+
+### Editing tool details
+This function allows our user to edit the details of a tool added to the inventory manager. If the details of a manufacturer or supplier changes, he can update it. Also, if the details entered initially were wrong he can then change it. 
+To be able to edit a tool:
+* You should have logged in with the instructions in the login feature
+* Click the edit tool button
+* Fill in the form with the necessary details and submit the button
+* If unable to edit, check all  fields to make sure you have put in the right detail(i.e put in a number for tool_id not text,or you have skipped a required field)
 
 ### Delete/ Remove a tool 
 This feature allows the administrator to remove a tool that no longer exist in the database or is sent out for repairs. There is a button that when pressed, goes into the database to find the id of the item that has been clicked on and removes it from the database.
