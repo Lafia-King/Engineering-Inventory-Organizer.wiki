@@ -72,3 +72,23 @@ To be able to do this:
 * Click on a tool you wish to remove from the database
 * Click the delete tool button 
 * Confirm/Reject your choice when the pop up message comes up by choosing either yes/no and submit
+
+### Add Manufacturer
+This feature allows the user to add a new manufacturer to the system.
+ 
+TO add a manufacturer:
+* Login with your credentials
+* Click on the "Manufacturer" link
+* Click on "add" on the manufacturer page
+* Click on submit
+
+### Update Manufacturer
+This feature allows the user to update the details of an existing manufacturer in the system.
+ 
+TO add a manufacturer:
+* Login with your credentials
+* Click on the "Manufacturer" link
+* Click on "edit" on the manufacturer page(by the manufacturer you want to edit)
+* Click on submit
+
+ 
