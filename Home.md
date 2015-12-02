@@ -76,7 +76,7 @@ To be able to do this:
 ### Add Manufacturer
 This feature allows the user to add a new manufacturer to the system.
  
-TO add a manufacturer:
+To add a manufacturer:
 * Login with your credentials
 * Click on the "Manufacturer" link
 * Click on "add" on the manufacturer page
@@ -85,7 +85,7 @@ TO add a manufacturer:
 ### Update Manufacturer
 This feature allows the user to update the details of an existing manufacturer in the system.
  
-TO add a manufacturer:
+To add a manufacturer:
 * Login with your credentials
 * Click on the "Manufacturer" link
 * Click on "edit" on the manufacturer page(by the manufacturer you want to edit)
