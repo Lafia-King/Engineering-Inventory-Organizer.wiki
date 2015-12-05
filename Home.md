@@ -1,5 +1,5 @@
 Welcome to the Engineering-Inventory-Organizer wiki!
-This wiki will serve as a user manual for the software application developed
+This wiki will serve as a user manual for the software application developed to serve as an inventory management system for the computer laboratories at Ashesi University
 
 ### Login
 This feature authenticates users who have direct access to all the tools in the inventory management system.
