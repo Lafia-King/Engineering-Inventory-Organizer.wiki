@@ -29,18 +29,15 @@ To search for a tool providing you have already logged on:
 * Select the tool to view full details
 
 ### Checkout a tool
-
 This feature allows the admin to checkout equipment for a user.
 
-To checkout a tool you have to be the admin.
-
+To checkout a tool you have to be the admin:
 *The admin views the bookings that have been made
 *The admin select the booking he wants to approve for checking out
 *Admin enters the return date for the equipment to be checked out
 
 
 ### Booking a tool
-
 This function allows a user to book a tool ahead of time.
 
 To Book a tool:
