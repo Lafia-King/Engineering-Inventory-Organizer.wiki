@@ -91,7 +91,7 @@ To be able to edit a tool:
 * Navigate to the users button on the left 
 * Click the edit tool button
 * Fill in the form with the necessary details and submit the button
-* If unable to edit, check all  fields to make sure you have put in the right detail(i.e if you have skipped a required field)
+* If unable to edit,check all  fields to make sure you have put in the right detail(i.e if you have skipped a required field)
 
 ### Add Manufacturer
 This feature allows the user to add a new manufacturer to the system.
