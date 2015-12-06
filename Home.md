@@ -92,7 +92,7 @@ To add a manufacturer:
 * Click on "edit" on the manufacturer page(by the manufacturer you want to edit)
 * Click on submit
 
- ### Add Supplier
+### Add Supplier
 This feature allows the user to add a new supplier to the system.
  
 To add a supplier :
