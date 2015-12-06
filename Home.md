@@ -92,4 +92,20 @@ To add a manufacturer:
 * Click on "edit" on the manufacturer page(by the manufacturer you want to edit)
 * Click on submit
 
+ ### Add Supplier
+This feature allows the user to add a new supplier to the system.
  
+To add a supplier :
+* Login with your credentials
+* Click on the "supplier" link
+* Click on "add" on the suppliers page
+* Click on submit
+
+### Update Supplier 
+This feature allows the user to update the details of an existing supplier in the system.
+ 
+To add a manufacturer:
+* Login with your credentials
+* Click on the "Supplier" link
+* Click on "edit" on the supplier page(by the supplier you want to edit)
+* Click on submit
