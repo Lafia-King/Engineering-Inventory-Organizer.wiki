@@ -74,6 +74,25 @@ To be able to do this:
 * Click the delete tool button 
 * Confirm/Reject your choice when the pop up message comes up by choosing either yes/no and submit
 
+### Add a user
+This function allows the administrator to add new users based on user type(admin, student and regular users).
+
+To be able to add a user:
+* You should have logged in with the instructions in the login feature
+* Navigate to the users button on the left 
+* Click the add user button
+* Fill in the form provided and submit the button
+* If unable to add, check all  fields to make sure you have put in the right detail(i.e if you have skipped a required field)
+
+### Editing user details
+This function allows our user to edit the details of the users added to the inventory manager. If the details of a user changes, he can update it. Also, if the details entered initially were wrong he can then change it. 
+To be able to edit a tool:
+* You should have logged in with the instructions in the login feature
+* Navigate to the users button on the left 
+* Click the edit tool button
+* Fill in the form with the necessary details and submit the button
+* If unable to edit, check all  fields to make sure you have put in the right detail(i.e if you have skipped a required field)
+
 ### Add Manufacturer
 This feature allows the user to add a new manufacturer to the system.
  
